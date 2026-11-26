@@ -1528,6 +1528,7 @@ PCs from 2013 or newer should be able to run the game without issue.</p>
 <p>Looking for help testing Plastic Memories with CrossOver or a WINE equivalent for MAC OS. Intrested? Reach out to Shaggy in our Discord!</p>
 </div>
 <h2 id="when-i-launch-plastic-memories-i-get-a-system-error-how-do-i-fix-it">When I launch Plastic Memories I get a System Error. How do I fix it?</h2>
+<p>These errors only apply to the version 1 PC patch (PC.7z) and to Linux installs through Lutris. The version 2 PC patch (PC.zip) needs no DirectX or Visual C++ installs.</p>
 <p>There are four known errors that can pop up when launching Plastic Memories for the first time.</p>
 <ul>
 <li>Error: “d3dx9_43.dll was not found.” “XINPUT1_3.dll was not found”<br />
@@ -1539,18 +1540,18 @@ PCs from 2013 or newer should be able to run the game without issue.</p>
   If reinstalling DirectX or Visual C++ fails to fix the issue, try putting <a href="https://github.com/Shaggythecat/PlaMemo-Manual-Files/raw/main/DLL/D3DX9_43.dll">d3dx9_43.dll</a> in your PlaMemo folder.</li>
 </ul>
 <h2 id="why-are-cutscenes-not-playing">Why are cutscenes not playing?</h2>
-<p>You need to install the K-Lite codec basic pack from <a href="https://codecguide.com/download_k-lite_codec_pack_basic.htm">here</a>.</p>
+<p>The version 2 PC patch (PC.zip) plays cutscenes on its own. If you are using the version 1 patch or Lutris, you need to install the K-Lite codec basic pack from <a href="https://codecguide.com/download_k-lite_codec_pack_basic.htm">here</a>.</p>
 <div class="admonition warning">
 <p>Make sure not to install the bundled software with the installer.</p>
 </div>
 <h2 id="how-do-i-exit-interaction-mode">How do I exit Interaction Mode?</h2>
 <p>On PlayStation Vita press and hold the Cross(X) button.  </p>
-<p>On PC press and hold Circle, B on Xbox controllers, or Z on your keyborad.</p>
+<p>On PC press and hold Circle, B on Xbox controllers, Z on your keyboard, or the right mouse button.</p>
 <h2 id="how-do-i-mod-my-playstation-vita">How do I mod my PlayStation Vita?</h2>
 <p>Follow the excellent written guide at <a href="https://vita.hacks.guide/">Vita.Hacks.Guide</a> to mod your Playstation Vita. </p>
 <h2 id="after-installing-the-patch-i-get-a-black-screen-when-launching-plastic-memories">After installing the patch I get a black screen when launching Plastic Memories.</h2>
-<p>Most likely you’ve only downloaded the PC patch, and are trying to launch the updated game executable without patching the base game.</p>
-<p>Or you’ve installed the wrong version of the patch. Verify that you downloaded and installed the correct patch, <strong>PC.7z</strong> is intended for the PC conversion and <strong>Vita.7z</strong> is intended for use on the physical or digital Playstation Vita release.</p>
+<p>Most likely PlaMemo.exe was not extracted into the PC Conversion's folder. PlaMemo.exe, the eng folder and the game's windata folder must all be in the same folder.</p>
+<p>Or you’ve installed the wrong version of the patch. Verify that you downloaded and installed the correct patch, <strong>PC.zip</strong> is intended for the PC conversion and <strong>Vita.7z</strong> is intended for use on the physical or digital Playstation Vita release.</p>
 <div class="admonition warning">
 <p><a href="https://en.wikipedia.org/wiki/Cyrillic_script">Cyrillic</a> characters in the file path will also cause this issue.</p>
 </div>
@@ -1586,7 +1587,7 @@ PCs from 2013 or newer should be able to run the game without issue.</p>
 <li>At a certain point in the game a menu may appear blurry and have some text fringing.  </li>
 <li>In rare cases, on PC, choices may appear washed out and transparent when skipping. To fix it, open and close the system menu.  </li>
 <li>A quick save created from the added choice in the prologue will return you to the title screen when attempting to load that save.  </li>
-<li>Screen tearing is noticeable on older systems. Open “Plastic Memories.txt” and set VSYNC to 0 to fix it.  </li>
+<li>Version 1 patch only: screen tearing is noticeable on older systems. Open “Plastic Memories.txt” and set VSYNC to 0 to fix it.  </li>
 <li>Steam Deck users will experience stuttering in cutscenes if SteamOS’s frame limiter is enabled. </li>
 </ul>
 <div class="admonition question">

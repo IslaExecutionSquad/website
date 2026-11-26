@@ -1289,15 +1289,22 @@
   /* h2 { text-align: center; } */
 </style>
 <script>
-fetch("https://api.github.com/repos/islaexecutionsquad/website/releases")
-  .then(res => res.json())
-  .then(data => {
-    const asset = data[0].assets.find(asset => asset.name === "PC.7z");
-    const total = asset ? asset.download_count : "Not found";
-    document.getElementById("pc").innerText = total + " times";
-  });
+// (each release by its tag: the newest release is no longer the one holding every file. The PC count adds the
+// v1 PC.7z downloads to the v2 PC.zip ones)
+const releaseAsset = (repo, tag, name) =>
+  fetch(`https://api.github.com/repos/${repo}/releases/tags/${tag}`)
+    .then(res => res.json())
+    .then(rel => { const a = (rel.assets || []).find(a => a.name === name); return a ? a.download_count : 0; })
+    .catch(() => 0);
 
-fetch("https://api.github.com/repos/shaggythecat/PlaMemo-Manual-Files/releases") 
+Promise.all([
+  releaseAsset("islaexecutionsquad/website", "v1", "PC.7z"),
+  releaseAsset("islaexecutionsquad/website", "v2", "PC.zip"),
+]).then(([v1, v2]) => {
+  document.getElementById("pc").innerText = (v1 + v2) + " times";
+});
+
+fetch("https://api.github.com/repos/shaggythecat/PlaMemo-Manual-Files/releases")
   .then(res => res.json())
   .then(data => {
     const asset = data[0].assets.find(asset => asset.name === "PC.7z");
@@ -1311,9 +1318,13 @@ fetch("https://api.github.com/repos/shaggythecat/PlaMemo-Manual-Files/releases")
         <h2>Plastic Memories - PC English Patch</h2>
         <h3>Windows (PC)</h3>
         <ul>
-            <a href="https://github.com/IslaExecutionSquad/website/releases/download/v1/PC.7z" class="md-button md-button--primary">Download PC Patch</a>
+            <a href="https://github.com/IslaExecutionSquad/website/releases/download/v2/PC.zip" class="md-button md-button--primary">Download PC Patch</a>
             <p></p>
             <li>Installation instructions can be found <a href=/install-guide/PC>here</a>.</li>
+            <li>Version 2: a quality of life update.</li>
+            <li>Version 1 (PC.7z, April 1st 2025) is still available
+                <a href="https://github.com/IslaExecutionSquad/website/releases/download/v1/PC.7z">here</a>.
+                Its installation instructions are at the end of the <a href=/install-guide/PC>install guide</a>.</li>
             <li>This patch has been downloaded <span id="pc">00 times</span> since April 1st 2025.</li>
         </ul>
         <h3>Linux/Steam Deck</h3>
@@ -1334,7 +1345,7 @@ fetch("https://api.github.com/repos/shaggythecat/PlaMemo-Manual-Files/releases")
     </div>
     <div class="project-item2">
         <!-- <p><h2>Download the latest version of the Plastic Memories English Patch by clicking the image below!<h2></p> -->
-        <a href="https://github.com/IslaExecutionSquad/website/releases/download/v1/PC.7z">
+        <a href="https://github.com/IslaExecutionSquad/website/releases/download/v2/PC.zip">
             <img src="/assets/images/steam_library_english.webp" alt="PlaMemo PC" class="project-img">
         </a>
     </div>

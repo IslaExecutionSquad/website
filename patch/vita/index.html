@@ -1289,10 +1289,11 @@
   /* h2 { text-align: center; } */
 </style>
 <script>
-fetch("https://api.github.com/repos/islaexecutionsquad/website/releases")
+// (the v1 release by its tag: newer releases hold only the PC patch)
+fetch("https://api.github.com/repos/islaexecutionsquad/website/releases/tags/v1")
   .then(res => res.json())
-  .then(data => {
-    const asset = data[0].assets.find(asset => asset.name === "Vita.7z");
+  .then(rel => {
+    const asset = (rel.assets || []).find(asset => asset.name === "Vita.7z");
     const total = asset ? asset.download_count : "Not found";
     document.getElementById("vita").innerText = total + " times";
   });
