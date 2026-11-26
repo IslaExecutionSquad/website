@@ -39,6 +39,8 @@ Vita3k can be used to play the game on Mac.
     Looking for help testing Plastic Memories with CrossOver or a WINE equivalent for MAC OS. Intrested? Reach out to Shaggy in our Discord!
 
 ## When I launch Plastic Memories I get a System Error. How do I fix it?  
+These errors only apply to the version 1 PC patch (PC.7z) and to Linux installs through Lutris. The version 2 PC patch (PC.zip) needs no DirectX or Visual C++ installs.
+
 There are four known errors that can pop up when launching Plastic Memories for the first time.
 
 * Error: “d3dx9_43.dll was not found.” “XINPUT1_3.dll was not found”  
@@ -50,7 +52,7 @@ There are four known errors that can pop up when launching Plastic Memories for 
   If reinstalling DirectX or Visual C++ fails to fix the issue, try putting [d3dx9_43.dll](https://github.com/Shaggythecat/PlaMemo-Manual-Files/raw/main/DLL/D3DX9_43.dll) in your PlaMemo folder.
 
 ## Why are cutscenes not playing?  
-You need to install the K-Lite codec basic pack from [here](https://codecguide.com/download_k-lite_codec_pack_basic.htm).
+The version 2 PC patch (PC.zip) plays cutscenes on its own. If you are using the version 1 patch or Lutris, you need to install the K-Lite codec basic pack from [here](https://codecguide.com/download_k-lite_codec_pack_basic.htm).
 
 !!! warning ""
     Make sure not to install the bundled software with the installer.
@@ -58,15 +60,15 @@ You need to install the K-Lite codec basic pack from [here](https://codecguide.c
 ## How do I exit Interaction Mode?
 On PlayStation Vita press and hold the Cross(X) button.  
 
-On PC press and hold Circle, B on Xbox controllers, or Z on your keyborad.
+On PC press and hold Circle, B on Xbox controllers, Z on your keyboard, or the right mouse button.
 
 ## How do I mod my PlayStation Vita?  
 Follow the excellent written guide at [Vita.Hacks.Guide](https://vita.hacks.guide/) to mod your Playstation Vita. 
 
 ## After installing the patch I get a black screen when launching Plastic Memories.  
-Most likely you’ve only downloaded the PC patch, and are trying to launch the updated game executable without patching the base game.
+Most likely PlaMemo.exe was not extracted into the PC Conversion's folder. PlaMemo.exe, the eng folder and the game's windata folder must all be in the same folder.
 
-Or you’ve installed the wrong version of the patch. Verify that you downloaded and installed the correct patch, **PC.7z** is intended for the PC conversion and **Vita.7z** is intended for use on the physical or digital Playstation Vita release.
+Or you’ve installed the wrong version of the patch. Verify that you downloaded and installed the correct patch, **PC.zip** is intended for the PC conversion and **Vita.7z** is intended for use on the physical or digital Playstation Vita release.
 
 !!! warning ""
     [Cyrillic](https://en.wikipedia.org/wiki/Cyrillic_script) characters in the file path will also cause this issue.
@@ -109,7 +111,7 @@ Check [PlaMemo's VNDB page](https://vndb.org/v19441) to see if there is an activ
 * At a certain point in the game a menu may appear blurry and have some text fringing.  
 * In rare cases, on PC, choices may appear washed out and transparent when skipping. To fix it, open and close the system menu.  
 * A quick save created from the added choice in the prologue will return you to the title screen when attempting to load that save.  
-* Screen tearing is noticeable on older systems. Open “Plastic Memories.txt” and set VSYNC to 0 to fix it.  
+* Version 1 patch only: screen tearing is noticeable on older systems. Open “Plastic Memories.txt” and set VSYNC to 0 to fix it.  
 * Steam Deck users will experience stuttering in cutscenes if SteamOS’s frame limiter is enabled. 
 
 !!! question ""

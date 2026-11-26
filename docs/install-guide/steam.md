@@ -16,7 +16,7 @@ keywords:
 1. Open Steam.  
 2. Go to your library, click “Add A Game” in the bottom left corner, and select “Add a Non-Steam Game”.  
 3. A window will pop up. Click “Browse” at the bottom of the window. This will open your file explorer.  
-4. Navigate to where you extracted Plastic Memories, select “Plastic Memories.exe”, and click “Open” in the bottom right corner.  
+4. Navigate to where you extracted Plastic Memories, select “PlaMemo.exe”, and click “Open” in the bottom right corner.  
 5. The file explorer will close and Plastic Memories will show up in the previous window with a checkmark next to it.   
 6. Click “Add Selected Programs” at the bottom of the window.   
 7. You should now have a shortcut for Plastic Memories on Steam.
@@ -33,7 +33,7 @@ keywords:
 
 1. Find Plastic Memories in your Steam library and click on it. It should take you to its shortcut page.  
 2. Right-click the area above the green play button and select “Set Custom Background”.  
-3. Navigate to the folder where you extracted the contents of “PC.7z”, open the “Steam Assets” folder, and select “steam\_library\_hero.png”  
+3. Navigate to the folder where you extracted the contents of “PC.zip”, open the “Steam Assets” folder, and select “steam\_library\_hero.png”  
 4. Right-click again in the same area and select “Set Custom Logo”.  
 5. This should reopen the folder you were just in. There are two logo variations: “steam\_logo.png” and “steam\_logo\_english.png”. Choose whichever one you like.  
 6. Now launch Plastic Memories and exit the game. This will add it to your “Recent Games” list.  
