@@ -1,5 +1,4 @@
 ---
-title: 
 description: Patch Prerequisites
 image: https://www.islaexecutionsquad.com/assets/images/steam_library_no_logo.webp
 keywords:

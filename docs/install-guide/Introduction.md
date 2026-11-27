@@ -1,5 +1,4 @@
 ---
-title: 
 description: Install Guide Introduction
 image: https://www.islaexecutionsquad.com/assets/images/steam_library_no_logo.webp
 keywords:
@@ -9,7 +8,6 @@ keywords:
 <style>
   h1 { text-align: center; }
   h2 { text-align: center; }
-.pdf { width: 100%; align: center }
 </style>
 # Introduction
 
@@ -19,6 +17,7 @@ It is *highly* recommended that everyone read and follow the installation instru
 
 While the second part isn’t written with the intent to spoil, it will contain thematic and referential spoilers, especially with regard to all available choices that can be made throughout the game as well as general explanations of what each part of the game includes. As such, it is recommended that all players follow the intended game experience as closely as possible before referring to the walkthrough.
 
-<h1>Original Manual<h1>
-<iframe src="https://docs.google.com/document/d/1gI6FSbLHLvt_aw54zzg5dgn2xRVqMkQZtXMkkqvUKRs/preview" 
-        width="800" height="1000"></iframe>
+## Original Manual
+<div class="doc-embed">
+  <iframe src="https://docs.google.com/document/d/1gI6FSbLHLvt_aw54zzg5dgn2xRVqMkQZtXMkkqvUKRs/preview" title="Original Manual"></iframe>
+</div>

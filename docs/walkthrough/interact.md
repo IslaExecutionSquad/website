@@ -15,56 +15,141 @@ keywords:
   h2 { text-align: center; }
 
         .content {
-            padding: 20px;
+            padding: 12px 0 20px;
         }
         .game-container {
             width: 100%;
-            max-width: 1920px;
+            max-width: 1120px;
             margin: 0 auto;
             position: relative;
         }
-        canvas {
+        .game-frame {
+            display: block;
             width: 100%;
-            border-radius: 8px;
+            aspect-ratio: 16 / 9;
             height: auto;
+            border: 0;
+            border-radius: 10px 10px 0 0;
+            background: #000;
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
         }
-        .fullscreen-btn {
-            position: absolute;
-            bottom: 15x;
-            right: 10px;
+        .costume-ribbon {
+            background: rgba(20, 22, 30, 0.92);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-top: 0;
+            border-radius: 0 0 10px 10px;
+            padding: 8px 10px;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+        }
+        .costume-strip {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            overflow-x: auto;
+            padding: 3px 2px 4px;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(255, 255, 255, 0.28) transparent;
+        }
+        .costume-tile {
+            flex: 1 0 50px;
+            max-width: 66px;
+            aspect-ratio: 1 / 1;
+            padding: 3px;
+            border-radius: 9px;
+            border: 2px solid rgba(255, 255, 255, 0.18);
+            background: #fff;
             cursor: pointer;
-            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease, opacity 0.14s ease;
         }
-        .top-left-image {
-            position: absolute;
-            top: 10px;
-            left: 0px;
-            width: 200px;
-            height: auto;
-         }
+        .costume-tile img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            pointer-events: none;
+            border-radius: 6px;
+            margin: 0 !important;
+        }
+        .costume-tile:hover:not(:disabled) {
+            transform: translateY(-2px);
+            border-color: #ff8aa5;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+        }
+        .costume-tile.active {
+            border-color: #ff5f87;
+            box-shadow: 0 0 0 2px rgba(255, 95, 135, 0.35), 0 4px 12px rgba(0, 0, 0, 0.4);
+        }
+        .costume-tile:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
 </style>
 
-# Interaction Mode
-<body>
-    <div class="content">
-        <div class="game-container">
-            <canvas class="emscripten" id="canvas" oncontextmenu="event.preventDefault()"></canvas>
-            <div class="fullscreen-btn"><img src="/walkthrough/interact/TemplateData/fullscreen.png" width="38" height="38" alt="Fullscreen" title="Fullscreen" onclick="SetFullscreen(1);" /></div>
-            <img src="/walkthrough/interact/monday.webp" alt="Monday Image" class="top-left-image">
+# Interaction Mode[^1]
+<div class="content">
+    <div class="game-container">
+        <iframe id="interactFrame" class="game-frame" src="/walkthrough/interact/game.html" title="Plastic Memories Interaction Mode Web Demo" allow="fullscreen; autoplay" allowfullscreen></iframe>
+        <div class="costume-ribbon" aria-label="Isla outfit selector">
+            <div id="ribbonCostumeStrip" class="costume-strip"></div>
         </div>
     </div>
-    <script type='text/javascript'>
-        var Module = {
-            TOTAL_MEMORY: 268435456,
-            errorhandler: null,
-            compatibilitycheck: null,
-            dataUrl: "/walkthrough/interact/Release/webgl.data",
-            codeUrl: "/walkthrough/interact/Release/webgl.js",
-            memUrl: "/walkthrough/interact/Release/webgl.mem"
-        };
-    </script>
-    <script src="/walkthrough/interact/Release/UnityLoader.js"></script>
-</body>
+</div>
+<script>
+(function () {
+    var COSTUMES = [
+        { id: "aa", name: "Winter Work Outfit" },
+        { id: "ab", name: "Summer Work Outfit" },
+        { id: "ac", name: "Ribbon Blouse Set" },
+        { id: "ad", name: "Cardigan Set" },
+        { id: "ae", name: "T-shirt Set" },
+        { id: "af", name: "Dress" },
+        { id: "ag", name: "Yukata" },
+        { id: "ah", name: "Bikini" },
+        { id: "ai", name: "Nurse Costume" },
+        { id: "aj", name: "Training Outfit" },
+        { id: "ak", name: "Button-up Shirt" },
+        { id: "al", name: "Bunny Costume" },
+        { id: "am", name: "Waitress Costume" },
+        { id: "an", name: "Cheongsam" },
+        { id: "ao", name: "Tennis Outfit" }
+    ];
+    var frame = document.getElementById("interactFrame");
+    var strip = document.getElementById("ribbonCostumeStrip");
+    if (!frame || !strip) return;
+
+    var tiles = {};
+    COSTUMES.forEach(function (c, i) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "costume-tile" + (i === 0 ? " active" : "");
+        btn.title = c.name;
+        btn.setAttribute("aria-label", c.name);
+        var img = document.createElement("img");
+        img.src = "/walkthrough/interact/icons/" + c.id + ".webp";
+        img.alt = c.name;
+        btn.appendChild(img);
+        btn.addEventListener("click", function () {
+            if (frame.contentWindow) {
+                frame.contentWindow.postMessage({ type: "set-outfit", id: c.id }, "*");
+            }
+        });
+        strip.appendChild(btn);
+        tiles[c.id] = btn;
+    });
+
+    window.addEventListener("message", function (e) {
+        var msg = e.data;
+        if (!msg || msg.type !== "outfit-state") return;
+        Object.keys(tiles).forEach(function (k) {
+            tiles[k].classList.toggle("active", k === msg.id);
+            tiles[k].disabled = !!msg.busy;
+        });
+    });
+})();
+</script>
 <!-- ??? tip "Interaction Mode Demo"
     Cool huh? This is unplayable on the offical website for the Plastic Memories Visual Novel. If you found this you get a cookie. Let us know in our Discord what you think! -->
 
@@ -160,6 +245,6 @@ keywords:
 - Each of these costumes provide two unique reactions with either touch type, in any area, as long as Isla’s emotion is Happy or Overjoyed.  
 - As with other unique reactions, they are entirely random, so it may take several touches to find them.
 
-[^1]:The Interaction Mode demo used on this page was found on [MAGES' offical website](https://game.mages.co.jp/plastic-memories/system/) for the game, however the demo is non-functional due to some files being misnamed.<br>
-    - The demo is left in Japanese due to being unable to modify the demo. It uses WebGL Unity 5.4.0f.<br>
+[^1]: The Interaction Mode demo used on this page was found on [MAGES' official website](https://game.mages.co.jp/plastic-memories/system/) for the game, however the demo is non-functional there due to some files being misnamed.<br>
+    - Translated into English by Isla Execution Squad. It uses WebGL Unity 5.4.0f.<br>
     - The demo can be experienced outside of this page [here](/walkthrough/interact/game.html).

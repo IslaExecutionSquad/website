@@ -21,15 +21,15 @@
 
 {# --- Safe custom meta tags --- #}
 {% if page and page.meta %}
-  {% set title = page.meta.title or config.site_name %}
-  {% set description = page.meta.description or config.site_description %}
+  {% set title = config.site_name if page.is_homepage else (page.meta.title or page.title or config.site_name) %}
+  {% set description = page.meta.description or config.site_description or "" %}
   {% set image = page.meta.image or config.extra.social_image or "" %}
   {% set url = page.canonical_url or config.site_url %}
   {% set twitter_card = page.meta.twitter_card or "summary" %}
   {% set keywords = page.meta.keywords or [] %}
 {% else %}
-  {% set title = config.site_name %}
-  {% set description = config.site_description %}
+  {% set title = (page.title if page and page.title else config.site_name) %}
+  {% set description = config.site_description or "" %}
   {% set image = config.extra.social_image or "" %}
   {% set url = config.site_url %}
   {% set twitter_card = "summary" %}
@@ -62,14 +62,17 @@
   </div>
 </div>
 <script>
-  const items = document.querySelectorAll('.announce-item');
-  let index = 0;
+  (() => {
+    const items = document.querySelectorAll('.announce-item');
+    if (items.length < 2) return;
+    let index = 0;
 
-  setInterval(() => {
-    items[index].classList.remove('show');
-    index = (index + 1) % items.length;
-    items[index].classList.add('show');
-  }, 10000);
+    setInterval(() => {
+      items[index].classList.remove('show');
+      index = (index + 1) % items.length;
+      items[index].classList.add('show');
+    }, 10000);
+  })();
 </script>
 {% endblock %}
 

@@ -1,5 +1,4 @@
 ---
-title: 
 description: Plastic Memories Vita Install Guide
 image: https://www.islaexecutionsquad.com/assets/images/steam_library_no_logo.webp
 keywords:
@@ -20,9 +19,9 @@ Physical or digital copy of the game
     a.  Download repatch.skprx from the [release](https://github.com/dots-tb/rePatch-reDux0/releases) page.  
     b.  Move repatch.skprx into the ur0:tai/ folder of your Vita.  
     c.  In the config.txt file which is located in the same folder, write “ur0:tai/repatch.skprx” under \*KERNEL. Save the file and reboot.
-    ‎ 
+     
     <div class="image-container">
-    <img src="/assets/images/image32.webp" style="width: 800px;" alt="Controls">
+    <img src="/assets/images/image32.webp" style="width: 800px;" alt="Vita config.txt example">
     </div>
     <span class="c27">
     Your config.txt file should look something like this once you have installed the RePatch plugin (ignore all the other plugins in the image).
@@ -35,7 +34,7 @@ Physical or digital copy of the game
 3. Copy over the RePatch folder from the patch you downloaded into the ux0: directory of your Vita. Replace any files if necessary. 
 
     <div class="image-container">
-    <img src="/assets/images/image64.webp" style="width: 300px;" alt="Controls">
+    <img src="/assets/images/image64.webp" style="width: 300px;" alt="RePatch folder structure">
     </div>
 
     <span class="c27">
@@ -46,6 +45,6 @@ Physical or digital copy of the game
 
 A video tutorial for this installation method is available here:
 
-<div style="display: flex; justify-content: center;">
-  <iframe width="1120" height="630" src="https://www.youtube.com/embed/EobvErOhF88" frameborder="0" allowfullscreen></iframe>
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/EobvErOhF88" title="PlayStation Vita installation video tutorial" allowfullscreen></iframe>
 </div>

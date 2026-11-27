@@ -1,9 +1,13 @@
 site_name: Isla Execution Squad
 site_url: https://www.islaexecutionsquad.com/
+site_description: Translation projects, patches, and guides by the Isla Execution Squad.
 nav:
   - Home: index.md
   - Plastic Memories Visual Novel:
-    - Patch Download: patch.md
+    - Patch Download:
+      - patch/index.md
+      - PC Patch: patch/pc.md
+      - PS Vita Patch: patch/vita.md
     - Trailers: install-guide/trailer.md
     - Introduction: install-guide/Introduction.md
     - Patch Installation:
@@ -33,26 +37,24 @@ theme:
   name: material
   custom_dir: overrides
   palette:
+    # Dark Mode (default)
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+      primary: custom
     # Light Mode
     - scheme: default
       toggle:
         icon: material/weather-night
         name: Dark mode
-      primary: dark blue
-    # Dark Mode
-    - scheme: slate
-      toggle:
-        icon: material/weather-sunny
-        name: Light mode
       primary: custom
   features:
     - navigation.top
     - navigation.tabs
     - navigation.expand
     - navigation.tracking
-    - navigation.expand
     - toc.integrate
-    - markdown_grid_tables
     - navigation.indexes
     - content.footnote.tooltips
     - announce.dismiss
@@ -67,6 +69,7 @@ theme:
 
 extra:
   dmca_email: webmaster@islaexecutionsquad.com
+  social_image: https://www.islaexecutionsquad.com/assets/images/steam_library_no_logo.webp
   social:
     - icon: fontawesome/brands/discord
       link: https://discord.gg/A65RE2CMFn
@@ -87,7 +90,6 @@ markdown_extensions:
       alternate_style: true
   - admonition
   - pymdownx.details
-  - pymdownx.superfences
   - attr_list
   - md_in_html
   - pymdownx.blocks.caption
@@ -108,7 +110,7 @@ extra_javascript:
   # - side.js
 
 repo_url: https://discord.gg/A65RE2CMFn
-repo_name: <h3>Join our Discord!</h3>
+repo_name: Join our Discord!
 
 plugins:
   - search:

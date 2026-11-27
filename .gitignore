@@ -1,3 +1,5 @@
-~./docs/assets/images/old
+docs/assets/images/old/
 .venv*/
+.cache/
 site/
+*.cbz

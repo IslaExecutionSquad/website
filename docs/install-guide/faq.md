@@ -1,20 +1,11 @@
 ---
-title: Frequently Asked Questions - Isla Execution Squad
+title: Frequently Asked Questions
 description: You have a question. This page has the answer. Maybe.
 image: https://www.islaexecutionsquad.com/assets/images/steam_library_no_logo.webp
 keywords:
   - Isla Execution Squad
   - Plastic Memories
 ---
-<script>
-    document.addEventListener("DOMContentLoaded", function() {
-    document.querySelectorAll(".md-ellipsis").forEach(el => {
-        if (el.textContent.trim() === "Plastic Memories Visual Novel") {
-            el.style.display = "none";
-        }
-    });
-});
-</script>
 <style>
   h1 { text-align: center; }
 </style>
@@ -36,7 +27,7 @@ It should be possible with WINE or CrossOver by installing dependencies mentione
 Vita3k can be used to play the game on Mac. 
 
 !!! note "Help Wanted"
-    Looking for help testing Plastic Memories with CrossOver or a WINE equivalent for MAC OS. Intrested? Reach out to Shaggy in our Discord!
+    Looking for help testing Plastic Memories with CrossOver or a WINE equivalent for macOS. Interested? Reach out to Shaggy in our Discord!
 
 ## When I launch Plastic Memories I get a System Error. How do I fix it?  
 These errors only apply to the version 1 PC patch (PC.7z) and to Linux installs through Lutris. The version 2 PC patch (PC.zip) needs no DirectX or Visual C++ installs.
@@ -79,23 +70,23 @@ Unfortunately you can no longer easily buy Plastic Memories, because it has been
 At the time of writing, you can buy a physical copy of Plastic Memories on Ebay for about $120-$200 USD.
 
 ## Where can I download the game?
-While the PC Port of the game is an unoffical port it will not be linked on this site. You can find it in the Plastic Memories Discord communities, or that site that is a Japanese onomatopoeia for a cat's meow.
+While the PC Port of the game is an unofficial port it will not be linked on this site. You can find it in the Plastic Memories Discord communities, or that site that is a Japanese onomatopoeia for a cat's meow.
 
-As mentioned [above](#where-can-i-buy-plastic-memories), the PS Vita game cannot be purchaced anymore due to MAGES delisting the game in 2022. Though it can still be downloaded from the PSN serves, or found in the Plastic Memories Discord communities.
+As mentioned [above](#where-can-i-buy-plastic-memories), the PS Vita game cannot be purchased anymore due to MAGES delisting the game in 2022. Though it can still be downloaded from the PSN servers, or found in the Plastic Memories Discord communities.
 
 Please support MAGES by purchasing their visual novels on PlayStation, Nintendo Switch, [Steam](https://store.steampowered.com/curator/34514991-Science-Adventure-Series/), DMM, or [GOG](https://www.gog.com/en/game/chaos_head_noah).
 
 ### VirusTotal says the game is a virus.
-We can guarantee that the patch execuatable included with the patch download linked on this website, or on our Discord, is not a virus. While some security vendors my flag PlaMemo's execuatable as a virus it is marked as safe by major security vendors like Google and Microsoft. You can view the executable's report of VirusTotal [here](https://www.virustotal.com/gui/file/955fcad95b0c5f2f253a1a3a7483d5be7935684df822079a49f5ba4ac52e628e).
+We can guarantee that the patch executable included with the patch download linked on this website, or on our Discord, is not a virus. While some security vendors may flag PlaMemo's executable as a virus it is marked as safe by major security vendors like Google and Microsoft. You can view the executable's report on VirusTotal [here](https://www.virustotal.com/gui/file/955fcad95b0c5f2f253a1a3a7483d5be7935684df822079a49f5ba4ac52e628e).
 
 !!! danger
     Do not download pre-patched versions of the game, there are several sites that distribute the game pre-patched. We cannot confirm if the content distributed by those sites are safe.
 
 !!! tip ""
-    Still unsure? Have your oun antivirus like Windows Defender check your file before running it.
+    Still unsure? Have your own antivirus like Windows Defender check your file before running it.
 
 ## Are the improvements made for the English patch available for the Japanese version?
-For the PC a minor improvement patch was made using Bloody's fix for the conversion's broken controls, Shaggy's fix for a broken texture, and adds in DoubleEyepach's Prologue Skip. The minor improvement patch can be downloaded [here](/assets/Keyboard_Fix.zip).
+For the PC a minor improvement patch was made using Bloody's fix for the conversion's broken controls, Shaggy's fix for a broken texture, and adds in DoubleEyepatch's Prologue Skip. The minor improvement patch can be downloaded [here](/assets/Keyboard_Fix.zip).
 
 There is no improvement patch available for PS Vita.
 
@@ -104,7 +95,7 @@ Check [PlaMemo's VNDB page](https://vndb.org/v19441) to see if there is an activ
 <!-- If not head on over to [Project Resources](/resources.md) to start your several month to multi-year journey to translate the visual novel of all time. -->
 
 !!! tip "Spanish"
-    Stop by the #spanish-general in the IES Discord if you're intested in a Spanish trasnlation. Por qué!
+    Stop by #spanish-general in the IES Discord if you're interested in a Spanish translation. Por qué!
 
 ## Known Issues
 

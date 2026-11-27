@@ -12,41 +12,6 @@ keywords:
 <style>
   h1 { text-align: center; }
   h2 { text-align: center; }
-
-  .flex-table {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    border-collapse: collapse;
-  }
-
-  .flex-row {
-    display: flex;
-    justify-content: space-between;
-    border-bottom: 1px solid #ddd;
-    padding: 8px;
-  }
-
-  .flex-row.header {
-    font-weight: bold;
-  }
-
-  .flex-cell {
-    flex: 1;
-    padding: 8px;
-    text-align: center;
-  }
-
-  @media (max-width: 768px) {
-    .flex-row {
-      flex-direction: column;
-      text-align: left;
-    }
-    .flex-cell {
-      text-align: left;
-      padding: 4px 8px;
-    }
-  }
 </style>
 
 # Common Route Choices  

@@ -1,5 +1,4 @@
 ---
-title: 
 description: Plastic Memories PC Install Guide
 image: https://www.islaexecutionsquad.com/assets/images/steam_library_no_logo.webp
 keywords:
@@ -22,7 +21,7 @@ A graphics card with Vulkan support (most cards from 2012 or newer).
 4. The game boots to the MAGES logo with English text. Saves, settings and trophies are kept in a **save** folder next to PlaMemo.exe.
 
     <div class="image-container">
-    <img src="/assets/images/image19.webp" style="width: 800px;" alt="Controls">
+    <img src="/assets/images/image19.webp" style="width: 800px;" alt="MAGES logo">
     </div>
 
     <span class="c27"> 
@@ -47,8 +46,11 @@ A graphics card with Vulkan support (most cards from 2012 or newer).
     3. Run the game. If you get an error saying d3dx9_43.dll or XINPUT1_3.dll was not found, install the legacy DirectX SDK, found [here](https://www.microsoft.com/en-us/download/details.aspx?id=35). The game will fail to launch and show a black screen if [Cyrillic](https://en.wikipedia.org/wiki/Cyrillic_script) characters are in the file path.  
     4. The three indications that you’ve correctly installed the patch are the window title being Plastic Memories English Patch, English system loading text, and the game booting to the MAGES logo.
 
-    <div style="display: flex; justify-content: center;">
-      <iframe width="1120" height="630" src="https://www.youtube.com/embed/rpSlt2uJkfw" frameborder="0" allowfullscreen></iframe>
+    <div class="video-embed">
+      <button type="button" class="yt-facade" aria-label="Play Version 1 PC installation video tutorial" onclick="var f=document.createElement('iframe');f.src='https://www.youtube.com/embed/rpSlt2uJkfw?autoplay=1';f.title=this.getAttribute('aria-label');f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;this.replaceWith(f);">
+        <img src="https://i.ytimg.com/vi/rpSlt2uJkfw/maxresdefault.jpg" alt="Version 1 PC installation video tutorial">
+        <span class="yt-play" aria-hidden="true"></span>
+      </button>
     </div>
 
     In this video the PC port is incorrectly shown and referred to as “Plamemo.7z”, the name of the file currently is “PC Port.7z”.

@@ -1,5 +1,4 @@
 ---
-title: 
 description: The front page for IES projects.
 image: https://www.islaexecutionsquad.com/assets/images/steam_library_no_logo.webp
 keywords:
@@ -46,6 +45,7 @@ hide:
 });
 document.addEventListener("DOMContentLoaded", function () {
     const track = document.querySelector(".carousel-track");
+    if (!track) return;
     const originalImages = Array.from(track.querySelectorAll(".carousel-image"));
 
     // Duplicate the full set once so the track is exactly 2x wide: animating
@@ -124,31 +124,31 @@ document.addEventListener("DOMContentLoaded", function () {
     <p>Plastic Memories: Say to Good-bye</p>
     <!-- <a href=""> -->
       <img src="assets/images/pmstgb.webp" alt="Plastic Memories: Say to Good-bye" class="project-img">
-    </a>
+    <!-- </a> -->
   </div>
   <div class="project-item">
     <p>Steins;Gate - Theory-filled Heart of the Sweet Honey</p>
     <!-- <a href=""> -->
       <img src="assets/images/sg.webp" alt="Steins;Gate" class="project-img">
-    </a>
+    <!-- </a> -->
   </div>
-    <div class="project-item">
+  <div class="project-item">
     <p>Tari Tari</p>
     <!-- <a href=""> -->
       <img src="assets/images/tt.webp" alt="Tari Tari" class="project-img">
-    </a>
+    <!-- </a> -->
   </div>
   <div class="project-item">
     <p>Plastic Memories Mini Anthology Comics</p>
     <!-- <a href=""> -->
       <img src="assets/images/pmmca.webp" alt="Plastic Memories Mini Comic Anthology" class="project-img">
-    </a>
+    <!-- </a> -->
   </div>
   <div class="project-item">
     <p>Love Lab</p>
     <!-- <a href=""> -->
       <img src="assets/images/ll.webp" alt="Love Lab" class="project-img">
-    </a>
+    <!-- </a> -->
   </div>
 </div>
 

@@ -1,5 +1,4 @@
 ---
-title: 
 description: Plastic Memories Playing Through Steam
 image: https://www.islaexecutionsquad.com/assets/images/steam_library_no_logo.webp
 keywords:
@@ -22,11 +21,11 @@ keywords:
 7. You should now have a shortcut for Plastic Memories on Steam.
 
     <div class="image-container">
-    <img src="/assets/images/image44.webp" style="width: 800px;" alt="Controls">
+    <img src="/assets/images/image44.webp" style="width: 800px;" alt="Plastic Memories added to Steam">
     </div>
 
     <span class="c27">
-    Once added, It should look like this.
+    Once added, it should look like this.
     </span>
 
 ### Setting Custom Artwork
@@ -40,7 +39,7 @@ keywords:
 7. At the top of the left pane, click “Home”.  
 8. Under “Recent Games”, right-click “Plastic Memories”, hover over “Manage”, and select “Set Custom Artwork".
 
-    ‎ 
+     
 
     <div class="steam-container">
         <img src="/assets/images/image42.webp" class="game-background">
@@ -54,7 +53,7 @@ keywords:
         </div>
     </div>
 
-    ‎ 
+     
         
     <span class="c27">
         Plastic Memories should be the first game under “Recent Games” and bigger than other games. Meep.
@@ -63,7 +62,7 @@ keywords:
 9. There are three Steam Capsule variations to choose from: “steam\_capsule.png”, “steam\_capsule\_english.png”, and “steam\_capsule\_nologo.png”. Choose whichever one you like.  
 10. Now launch another game from your Steam Library. This will make Plastic Memories the second game in your Recent Games list.
 
-    ‎ 
+     
 
     <div class="steam-container">
         <img src="/assets/images/image42.webp" class="game-background">
@@ -77,33 +76,29 @@ keywords:
         </div>
     </div>
 
-    ‎ 
+     
     <span class="c27">
     Plastic Memories should now be the second game on the “Recent Games” list. Where's my wife?
     </span>
 
 11. Again under “Recent Games”, right-click “Plastic Memories”, hover over “Manage”, and select “Set Custom Artwork".  
-12. There are three Steam Library cover art variations: “steam\_libary.png”, “steam\_libary\_english.png”, and “steam\_libary\_nologo.png”. Choose whichever one you like.  
+12. There are three Steam Library cover art variations: “steam\_library.png”, “steam\_library\_english.png”, and “steam\_library\_nologo.png”. Choose whichever one you like.  
 13. Optional: Once more, right-click on Plastic Memories, select “Properties”, and click on the icon of Tsukasa and Isla. This will bring up a different file explorer. At the bottom, change the “File Type” from “Program Files (\*.exe)” to “All Files (\*.\*)”. Then navigate back to the Steam Assets folder and select “icon.png”.   
 14. Now Plastic Memories will match the rest of your Steam Library.
 
 <div class="steam-container">
     <div class="game-content2">
         <div class="game-item">
-            <img src="/assets/images/steam_library_english.webp" style="width: 200px;" class="game-image">
+            <img src="/assets/images/steam_library_english.webp" style="width: 200px;" class="game-image" alt="Steam library cover">
         </div>
         <div class="game-item">
-            <img src="/assets/images/steam_capsule_english.webp" style="width: 644px;" class="game-image">
+            <img src="/assets/images/steam_capsule_english.webp" style="width: 644px;" class="game-image" alt="Steam capsule art">
         </div>
-        <!-- <div class="game-item">
-            <img src="/assets/images/steam_library_no_logo.webp" style="width: 200px;" class="game-image">
-        </div> -->
     </div>
 </div>
 
-‎ 
 <span class="c27">
-These assets have been made available on [SteamGridDB](https://www.steamgriddb.com/game/5321950) for users who use programs such as [BoilR](https://github.com/PhilipK/BoilR) or [SGDBoop](http://SGDBoop) to automate adding game art to Steam.
+These assets have been made available on [SteamGridDB](https://www.steamgriddb.com/game/5321950) for users who use programs such as [BoilR](https://github.com/PhilipK/BoilR) or [SGDBoop](https://www.steamgriddb.com/boop) to automate adding game art to Steam.
 </span>
 
 ### Desktop: Steam Controller Remapping / Community Configurations
@@ -111,7 +106,7 @@ These assets have been made available on [SteamGridDB](https://www.steamgriddb.c
 1. In the top left corner of Steam, click “Steam” and select “Settings”.  
 2. In Settings, click on “Controller”.  
 3. Depending on what controller you use, tick "Enable Steam Input for PlayStation/Xbox/Switch/Generic Controllers".
-    ‎
+    
     <div class="image-container">
     <img src="/assets/images/image27.webp" style="width: 600px;" alt="Controls">
     </div>
@@ -145,6 +140,6 @@ The provided Steam controller configurations will fix several issues with the ga
 
 A video tutorial covering each section is available here:
 
-<div style="display: flex; justify-content: center;">
-  <iframe width="1120" height="630" src="https://www.youtube.com/embed/sqG6oFWt5Gc" frameborder="0" allowfullscreen></iframe>
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/sqG6oFWt5Gc" title="Playing through Steam video tutorial" allowfullscreen></iframe>
 </div>
