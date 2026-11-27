@@ -163,7 +163,7 @@
 </head>
 <body>
   <div id="chapterSelectContainer">
-    <ul id="chapterList" style="list-style:none; margin:0; padding:0; font-family: 'PirulenRegular', sans-serif; text-align: right;"PirulenRegular', sans-serif;"></ul>
+    <ul id="chapterList" style="list-style:none; margin:0; padding:0; font-family: 'PirulenRegular', sans-serif; text-align: right;"></ul>
   </div>
   <div id="logoContainer">
     <div id="siteLogo">IES Manga</div>
@@ -198,9 +198,9 @@
     const cbzPath = urlParams.get('file');
     const storageKey = `cbz-viewer-${cbzPath}`;
 
-    if (!cbzPath) {
-      document.body.innerHTML = "<p>No CBZ file specified. Use ?file=path/to/file.cbz</p>";
-      throw new Error("Missing file param");
+    if (!cbzPath || !/^\/assets\/manga\/[a-zA-Z0-9/_.-]+\.cbz$/.test(cbzPath) || cbzPath.includes('..')) {
+      document.body.innerHTML = "<p>No valid CBZ file specified. Use ?file=/assets/manga/path/to/file.cbz</p>";
+      throw new Error("Invalid or missing file param");
     }
 
     let images = [], index = 0, zoom = 1;
