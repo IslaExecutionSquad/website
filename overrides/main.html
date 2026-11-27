@@ -52,6 +52,30 @@
 {% endif %}
 {% endblock %}
 
+{% block header %}
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem("theme");
+      var isDark = saved !== "light";
+      var scheme = isDark ? "slate" : "default";
+      var index = isDark ? 0 : 1;
+      if (saved !== "dark" && saved !== "light") {
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+      }
+      if (typeof __md_set === "function") {
+        __md_set("__palette", {
+          index: index,
+          color: { media: "none", scheme: scheme, primary: "custom", accent: "indigo" }
+        });
+      }
+      document.body.setAttribute("data-md-color-scheme", scheme);
+    } catch (e) {}
+  })();
+</script>
+{{ super() }}
+{% endblock %}
+
 {% block announce %}
 <div class="announce-carousel">
   <div class="announce-item show">

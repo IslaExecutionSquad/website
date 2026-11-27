@@ -1,3 +1,28 @@
+function initThemePersistence() {
+    document.addEventListener("change", function (e) {
+        var target = e.target;
+        if (!target || target.name !== "__palette" || !target.checked) return;
+        var isDark = target.getAttribute("data-md-color-scheme") === "slate";
+        try {
+            localStorage.setItem("theme", isDark ? "dark" : "light");
+        } catch (err) {}
+    });
+
+    // Keep theme in sync when navigating via browser Back/Forward cache (bfcache)
+    window.addEventListener("pageshow", function (e) {
+        if (!e.persisted) return;
+        try {
+            var isDark = localStorage.getItem("theme") !== "light";
+            var scheme = isDark ? "slate" : "default";
+            var targetInput = document.querySelector('input[name="__palette"][data-md-color-scheme="' + scheme + '"]');
+            if (targetInput && document.body.getAttribute("data-md-color-scheme") !== scheme) {
+                targetInput.checked = true;
+                targetInput.dispatchEvent(new Event("change", { bubbles: true }));
+            }
+        } catch (err) {}
+    });
+}
+
 function initProjectTilt() {
     document.querySelectorAll(".project-img").forEach((img) => {
         img.addEventListener("mouseenter", () => {
@@ -15,6 +40,8 @@ function initProjectTilt() {
         });
     });
 }
+
+initThemePersistence();
 
 if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initProjectTilt);
