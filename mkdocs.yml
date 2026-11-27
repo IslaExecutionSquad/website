@@ -102,11 +102,11 @@ markdown_extensions:
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 extra_css:
-  - stylesheets/extra.css
+  - stylesheets/extra.css?v=20261127
   - stylesheets/Pirulen.css
 
 extra_javascript:
-  - theme.js
+  - theme.js?v=20261127
   # - side.js
 
 repo_url: https://discord.gg/A65RE2CMFn
